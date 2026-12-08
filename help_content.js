@@ -209,3 +209,5 @@ const HELP = {
     ]
   ]
 };
+
+HELP.advanced_control=['Advanced Control',[['Watch Table','Read-only simulated PLC tags for the selected robot.'],['HELP','List custom console commands.'],['READ tag / READ address / READ ALL','Read simulated variables.'],['DIAG','View fault records.'],['ACK code','Confirm receipt of a fault; does not clear it.'],['Arrow Up / Down','Recall command history.'],['CLEAR','Clear console output.'],['Robot Selector','Switch to another simulated PLC.']]];
